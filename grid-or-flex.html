@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejemplo Grid + Flexbox</title>
+<style>
+  /* --- GRID PRINCIPAL --- */
+  body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+  }
+  .layout {
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "menu content"
+      "footer footer";
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: 70px 1fr 50px;
+    height: 100vh;
+    gap: 0; 
+    background: #fff;
+    /* background: #f5f5f5; */
+  }
+
+  header {
+    grid-area: header;
+    background: #2196f3;
+    color: white;
+    display: flex;                /* ← usamos Flexbox aquí */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+  }
+
+  nav {
+    grid-area: menu;
+    background: #ddd;
+    padding: 10px;
+  }
+
+  main {
+    grid-area: content;
+    background: #fff;
+    padding: 20px;
+  }
+
+  footer {
+    grid-area: footer;
+    background: #2196f3;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+  }
+
+  /* --- Flexbox dentro del header --- */
+  .menu-items {
+    display: flex;
+    gap: 20px;
+  }
+
+  .menu-items a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .menu-items a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+    <div class="layout">
+        <header>
+        <h1>Mi Sitio Web</h1>
+        <div class="menu-items">
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Contacto</a>
+        </div>
+        </header>
+
+        <nav>
+        <h3>Menú lateral</h3>
+        <ul>
+            <li>Opción 1</li>
+            <li>Opción 2</li>
+            <li>Opción 3</li>
+        </ul>
+        </nav>
+
+        <main>
+        <h2>Contenido principal</h2>
+        <p>Este es el cuerpo del sitio, donde se muestra la información principal.</p>
+        </main>
+
+        <footer>
+        © 2025 Mi Sitio Web
+        </footer>
+    </div>
+
+</body>
+</html>

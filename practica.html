@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pagina Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+        }
+
+        .cabecera {
+            background-color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #ccc;
+        }
+
+        .logo {
+            border: 2px solid black;
+            padding: 10px 30px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .boton-menu {
+            padding: 8px 20px;
+            border: 2px solid black;
+            background-color: white;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .icono-buscar {
+            width: 50px;
+            height: 50px;
+            background-color: black;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .seccion-superior {
+            background-color: #ddd;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .caja-superior {
+            flex: 1;
+            text-align: center;
+        }
+
+        .caja-superior h2 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        .caja-superior h3 {
+            font-size: 14px;
+            color: #666;
+            text-transform: uppercase;
+        }
+
+        .banner-principal {
+            background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDLQgNxEw4y0U4Zf92cDfDnsMhQ0oUrdMw6A&s');
+            background-size: cover ;
+            background-position: center;
+            padding: 200px 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .contenedor-banner {
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+
+        .contenido-banner {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .texto-pequeno {
+            font-size: 12px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .titulo-grande {
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .botones-banner {
+            display: flex;
+            gap: 15px;
+        }
+
+        .boton-banner {
+            padding: 12px 30px;
+            border: 2px solid black;
+            background-color: white;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .contenedor-tarjetas {
+            background-color: white;
+            padding: 150px 50px 150px 50px;
+            display: flex;
+            gap: 50px;
+            justify-content: center;
+        }
+
+        .tarjeta {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .imagen-tarjeta {
+            width: 80%;
+            height: 300px;
+            border: 2px solid black;
+            margin-bottom: 15px;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .imagen-tarjeta img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .tarjeta h3 {
+            font-size: 14px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .tarjeta p {
+            font-size: 11px;
+            color: #777;
+            margin-bottom: 15px;
+        }
+
+        .boton-tarjeta {
+            padding: 10px 25px;
+            border: 2px solid black;
+            background-color: white;
+            cursor: pointer;
+            border-radius: 20px;
+            text-transform: uppercase;
+            font-size: 11px;
+        }
+
+        .seccion-inferior {
+            background-color: #d0d0d0;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .seccion-inferior h2 {
+            font-size: 16px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .campo-email {
+            width: 600px;
+            padding: 12px;
+            border: 2px solid black;
+            margin-bottom: 15px;
+            background-color: white;
+        }
+
+        .boton-suscribir {
+            padding: 10px 30px;
+            border: 2px solid black;
+            background-color: white;
+            cursor: pointer;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .logo-inferior {
+            border: 2px solid black;
+            padding: 10px 30px;
+            font-weight: bold;
+        }
+
+        .pie-pagina {
+            background-color: #e0e0e0;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .columna-pie {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .columna-pie h4 {
+            font-size: 12px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .columna-pie p {
+            font-size: 11px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .redes-sociales {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .redes-sociales p {
+            font-size: 11px;
+            color: #555;
+            line-height: 1.5;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="cabecera">
+        <div class="logo">LOGO</div>
+        <div class="menu">
+            <button class="boton-menu">Menu1</button>
+            <button class="boton-menu">Menu2</button>
+            <button class="boton-menu">Menu3</button>
+            <button class="boton-menu">Menu4</button>
+            
+        </div>
+    </div>
+
+    <div class="seccion-superior">
+        <div class="caja-superior">
+            <h2>Headline 1</h2>
+            <h3>Headline1</h3>
+        </div>
+        <div class="caja-superior">
+            <h2>Headline 2</h2>
+            <h3>Headline2</h3>
+        </div>
+    </div>
+
+    <div class="banner-principal">
+        <div class="contenedor-banner">
+            <div class="contenido-banner">
+                <div class="texto-pequeno">XXXXXXXXX HEADLINE 3 XXXXXXXXX</div>
+                <h1 class="titulo-grande">HEADLINE  3 </h1>
+                <div class="botones-banner">
+                    <button class="boton-banner">Boton 1</button>
+                    <button class="boton-banner">Boton 2</button>
+                    <button class="boton-banner">Boton 3</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="contenedor-tarjetas">
+        <div class="tarjeta">
+            <div class="imagen-tarjeta">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAPwrSmMahy1vLao6jETtt_MDj776dfqE_7w&s" alt="Section 1">
+            </div>
+            <h3>Section 1</h3>
+            <p>Lorem ipsum dolor sit amet</p>
+            <button class="boton-tarjeta">Boton 1</button>
+        </div>
+        <div class="tarjeta">
+            <div class="imagen-tarjeta">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPcEW3S1b1VxCWgrUdi38vkHsiMcEYbq0Vjg&s" alt="Section 2">
+            </div>
+            <h3>Section 2</h3>
+            <p>Lorem ipsum dolor sit amet</p>
+            <button class="boton-tarjeta">Boton 2</button>
+        </div>
+        <div class="tarjeta">
+            <div class="imagen-tarjeta">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVHOR18hZU_I6_lrSc_hFQta4vUdQxreu-oQ&s" alt="Section 3">
+            </div>
+            <h3>Section 3</h3>
+            <p>Lorem ipsum dolor sit amet</p>
+            <button class="boton-tarjeta">Boton 3</button>
+        </div>
+    </div>
+
+    <div class="seccion-inferior">
+        <h2>Headline 3</h2>
+        <input type="email" class="campo-email" placeholder="">
+        <button class="boton-suscribir">Boton </button>
+        <div class="logo-inferior">LOGO</div>
+    </div>
+
+    <div class="pie-pagina">
+        <div class="columna-pie">
+            <h4>Headline 4</h4>
+            <p>Lorem ipsum dolor<br>
+            Consectetur adipiscing<br>
+            Sed do eiusmod</p>
+        </div>
+        <div class="columna-pie">
+            <h4>Headline 4</h4>
+            <p>Tempor incididunt<br>
+            Ut labore et dolore<br>
+            Magna aliqua</p>
+        </div>
+        <div class="columna-pie">
+            <h4>Headline 4</h4>
+            <p>Ut enim ad minim<br>
+            Veniam quis nostrud<br>
+            Exercitation ullamco</p>
+        </div>
+        <div class="columna-pie redes-sociales">
+            <h4>Press Sources</h4>
+            <p>Instagram</p>
+            <p> Facebook</p>
+            <p> Twitter</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+    <!-- Encabezados:  -->
+    <header>
+        <h1 id="bienvenida" title="bienvenida">Bienvenidos a Tecnologias en Internet</h1>
+        <h2>Subtitulo dos </h2>
+    </header>
+    <!-- Párrafos y texto:  -->
+    <section>
+        <p> Bienvenidos a este <strong>es de contenido </strong> variado y se peude apreciar <em>varias</em> imagenes</p>
+    </section>
+    <!-- LISTAS -->
+     <section>
+        <!-- ordenadas -->
+         <ol>
+            <li>A</li>
+            <li>B</li>
+            <li>C</li>
+         </ol>
+         <!-- desordenadas -->
+          <ul>
+            <li>1</li>
+            <li>2</li>
+            <li>3</li>
+          </ul>
+     </section>
+     <!-- ENLACES -->
+      <section>
+        <a href="https://www.futurvia.es/blog/que-es-diseno-web-ejemplos" target="_blank" title="Ir a disenioweb">
+            Documento oficial de disenio web.
+        </a>
+      </section>
+      <!-- Imágenes: 
+	<img src="imagen.jpg" alt="Descripción"> -->
+    <section>
+        <img class="img-test" src="https://www.futurvia.es/sites/default/files/styles/twitter/public/2022-04/que-es-el-diseno-web-header.jpg?itok=2Ui9zhF_" alt="disenio"> 
+    </section>
+    <!-- Tablas: 
+	    <table>, <tr>, <td>, <th> -->
+    <section>
+        <table border="1">
+            <tr>
+                <th> Nombre </th>
+                <th>Edad</th>
+                <th>Nacionalidad</th>
+            </tr>
+            <!-- resultado -->
+            <tr>
+                <td>Daniel</td>
+                <td>20</td>
+                <td>Bolviano</td>
+            </tr>
+            <tr>
+               <td>Esmeralda</td>
+               <td>25</td>
+               <td>Peruana</td> 
+            </tr>
+        </table>
+    </section>
+    <!-- Formularios:
+	     <form>, <input>, <textarea>, <button> -->
+    <section>
+        <h3>Formulario de contacto</h3>
+        <form action="#" method="post" id="form-contacto" class="formulario">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Ingrese nombre"/>
+            <br><br>
+            <label for="correo">Correo:</label>
+            <input type="email" id="correo" placeholder="Ingrese correo"/>
+            <br><br>
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" cols="40" rows="5" placeholder="Escriba su mensaje aqui..."></textarea>
+            <br><br>
+            <button type="submit" title="Enviar form">ENVIAR</button>
+        </form>
+    </section>
+    <!-- multimedia -->
+    <section>
+        <label> Audio: </label> 
+        <audio controls src="audio.mp3"></audio><br>
+        <label> Video: </label> 
+        <video controls src="video.mp4"></video><br>
+        <label>Iframes (embeds):</label>
+        <iframe src="https://www.youtube.com/embed/ASASD123"></iframe>
+    </section>
+
+</body>
+</html>
